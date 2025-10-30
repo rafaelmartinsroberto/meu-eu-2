@@ -1,0 +1,19 @@
+body {
+    background-color: rgb(60, 246, 253);
+    font-family: Arial, sans-serif;
+}
+h1 {
+    color: rgb(0, 0, 0);
+    text align: center;
+}
+p {
+    color: rgb(0, 0, 0);
+    font-size: 18px;
+    text align: justify;
+}
+ul li {
+    color: rgb(0, 0, 0);
+}
+img {
+    justify-content: center;
+}
